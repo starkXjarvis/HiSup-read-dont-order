@@ -1,0 +1,64 @@
+[
+ {
+  "policy": "OUT (alpha=1), no sharing",
+  "params_curriculum": [
+   1.0,
+   0,
+   0.1
+  ],
+  "cost": 3044.9,
+  "fill": 0.536,
+  "bwr_factory": 187.99
+ },
+ {
+  "policy": "POUT, no sharing (local orders)",
+  "params_curriculum": [
+   0.05,
+   30,
+   0.1
+  ],
+  "cost": 576.1,
+  "fill": 0.921,
+  "bwr_factory": 0.61,
+  "params_on_path": [
+   0.1,
+   30,
+   0.1
+  ],
+  "cost_tuned_on_path": 311.0
+ },
+ {
+  "policy": "POUT, shared POS",
+  "params_curriculum": [
+   0.05,
+   12,
+   0.1
+  ],
+  "cost": 608.7,
+  "fill": 0.897,
+  "bwr_factory": 0.89,
+  "params_on_path": [
+   0.1,
+   30,
+   0.1
+  ],
+  "cost_tuned_on_path": 278.0
+ },
+ {
+  "policy": "Echelon POUT, shared POS",
+  "params_curriculum": [
+   0.1,
+   0,
+   0.1
+  ],
+  "cost": 521.5,
+  "fill": 0.895,
+  "bwr_factory": 4.69,
+  "params_on_path": [
+   0.2,
+   12,
+   0.1
+  ],
+  "cost_tuned_on_path": 305.5
+ }
+]

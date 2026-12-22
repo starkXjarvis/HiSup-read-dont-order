@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# uncompressed raw results (the .jsonl.gz copies are committed)
+results/**/*.jsonl
+!results/**/*.jsonl.gz
+*.log
+.venv/
+venv/

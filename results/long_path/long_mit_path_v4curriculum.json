@@ -1,0 +1,46 @@
+[
+ {
+  "policy": "OUT (alpha=1), no sharing",
+  "params": [
+   1.0,
+   0,
+   0.1
+  ],
+  "cost": 3044.9,
+  "fill": 0.536,
+  "bwr_factory": 187.99
+ },
+ {
+  "policy": "POUT, no sharing (local orders)",
+  "params": [
+   0.1,
+   30,
+   0.1
+  ],
+  "cost": 311.0,
+  "fill": 1.0,
+  "bwr_factory": 2.12
+ },
+ {
+  "policy": "POUT, shared POS",
+  "params": [
+   0.05,
+   24,
+   0.1
+  ],
+  "cost": 460.6,
+  "fill": 0.941,
+  "bwr_factory": 0.89
+ },
+ {
+  "policy": "Echelon POUT, shared POS",
+  "params": [
+   0.1,
+   0,
+   0.1
+  ],
+  "cost": 521.5,
+  "fill": 0.895,
+  "bwr_factory": 4.69
+ }
+]

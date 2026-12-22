@@ -1,0 +1,14 @@
+# method seed cost fill invalid invalid_kind length_stops zero_share n_orders_at_200cap
+flat_llm_qwen3-8b_t0.2_pv3 100 36792 0.87 0 parse0/schema0 0 0.341 14
+flat_llm_qwen3-8b_t0.2_pv3 101 83835 0.90 0 parse0/schema0 0 0.279 69
+flat_llm_qwen3-8b_t0.2_pv3 102 45244 0.895 0 parse0/schema0 0 0.337 27
+flat_llm_qwen3-4b_t0.2_pv3 100 29992 0.964 144 parse144/schema0 145 0.0 10
+flat_llm_qwen3-4b_t0.2_pv3 101 23336 0.93 143 parse143/schema0 145 0.005 5
+flat_llm_qwen3-4b_t0.2_pv3 102 46020 0.935 94 parse94/schema0 94 0.009 22
+flat_llm_qwen3-4b_t0.2_pv3_mt512 100 56076 0.928 22 parse22/schema0 22 0.01 32
+flat_llm_qwen3-4b_t0.2_pv3_mt512 101 72300 0.953 19 parse19/schema0 19 0.043 57
+flat_llm_qwen3-4b_t0.2_pv3_mt512 102 68652 0.93 14 parse14/schema0 14 0.019 47
+flat_llm_qwen3-8b_t0.2_pv3_mt512 100 45060 0.903 0 parse0/schema0 0 0.361 19
+flat_llm_qwen3-8b_t0.2_pv3_mt512 101 62080 0.913 0 parse0/schema0 0 0.312 55
+flat_llm_qwen3-8b_t0.2_pv3_mt512 102 68879 0.907 0 parse0/schema0 0 0.404 41
+flat_llm_qwen3-4b_t0.2_pv3_mt1024 100 64630 0.962 13 ? 13 ? ?

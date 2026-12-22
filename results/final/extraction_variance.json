@@ -1,0 +1,20 @@
+{
+ "inst": {
+  "n": 30,
+  "mean_r0": 945.793025719076,
+  "mean_r1": 943.9878654270002,
+  "mean_abs_diff": 32.767276912491404,
+  "mean_run_to_run_cv_pct": 2.435463032123144,
+  "max_cv_pct": 14.369951685700762
+ },
+ "ech": {
+  "n": 30,
+  "mean_r0": 756.7998720092233,
+  "mean_r1": 761.9920869548882,
+  "mean_abs_diff": 21.474546536439576,
+  "mean_run_to_run_cv_pct": 1.9789488103102506,
+  "max_cv_pct": 9.868914818013472
+ },
+ "identical_final_plan_share": 0.43333333333333335,
+ "identical_weekly_plans_share": 0.4666666666666667
+}

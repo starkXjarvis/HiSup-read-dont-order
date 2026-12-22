@@ -1,0 +1,34 @@
+{
+ "inst": {
+  "none": {
+   "alpha": 0.1,
+   "ss": 40,
+   "theta": 0.3,
+   "train_cost": 2118.4,
+   "train_fill": 0.9513
+  },
+  "perfect": {
+   "alpha": 0.1,
+   "ss": 40,
+   "theta": 0.3,
+   "train_cost": 2179.4,
+   "train_fill": 0.9537
+  }
+ },
+ "ech": {
+  "none": {
+   "alpha": 0.1,
+   "ss": 16,
+   "theta": 0.1,
+   "train_cost": 1216.5,
+   "train_fill": 0.9509
+  },
+  "perfect": {
+   "alpha": 0.2,
+   "ss": 4,
+   "theta": 0.1,
+   "train_cost": 878.1,
+   "train_fill": 0.965
+  }
+ }
+}

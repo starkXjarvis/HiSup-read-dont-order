@@ -1,0 +1,12 @@
+Kaggle 2026-12-01 ~10:56 UTC, code hisup_v6.tgz (dataset hisup-code v4), S6-hard seeds 100-129, T=0.7, 3 reads.
+Transcribed from the k5.py cell output (replay of each run's saved weekly plans through both executors;
+inst = installation POUT, ech = echelon POUT; pos/orc = shared POS / oracle with the same executor; w = wins/30; p = Wilcoxon).
+Raw file: /kaggle/working/round5_results.jsonl.gz (74.3 kB) -> downloaded to the user's Downloads folder.
+fvote3_qwen3-1.7b n30 rec1055 filt2.3 abst0.5 calls37 | inst 1055 pos1027 orc927 +2.7% w16 p0.781 | ech 822 pos852 orc753 -3.5% w22 p0.086
+   errs decoy_acted 16, missed_new 13, size 10, wrong_action(cancel->update) 9, wrong_action(new->update) 9, size+duration 8, duration 6, timing(-3) 4, ...
+fvote3_qwen3-4b  n30 rec979 filt4.6 abst0.5 calls30  | inst 979 pos1027 orc927 -4.7% w18 p0.069 | ech 776 pos852 orc753 -8.9% w26 p0.000
+   errs missed_new 20, missed_update 18, missed_cancel 10, duration 7, size 6, wrong_action(new->update) 6, timing(-4) 1
+vote3_qwen3-1.7b n30 rec1104 filt0.0 abst0.5 calls22 | inst 1104 pos1027 orc927 +7.4% w15 p0.441 | ech 858 pos852 orc753 +0.8% w18 p0.959
+   errs decoy_acted 76, wrong_action(new->update) 13, size 9, wrong_action(cancel->update) 9, missed_new 8, size+duration 8, duration 7, missed_update 5, ...
+vote3_qwen3-4b   n30 rec946 filt0.0 abst0.5 calls22  | inst 946 pos1027 orc927 -7.9% w22 p0.022 | ech 757 pos852 orc753 -11.2% w25 p0.000
+   errs duration 11, missed_new 11, size 5, size+duration 5, wrong_action(new->update) 5, missed_update 3, timing(+1)+duration 2, wrong_action(cancel->update) 1, ...
